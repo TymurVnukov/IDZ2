@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Таймер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>⏳ Таймер</h1>
+
+    <label>
+        Період (секунди):
+        <input type="number" id="duration" min="1" value="10">
+    </label>
+
+    <label>
+        Після завершення:
+        <select id="mode">
+            <option value="stop">Зупинити</option>
+            <option value="repeat">Повторити</option>
+        </select>
+    </label>
+
+    <div class="time" id="timeDisplay">00:00</div>
+
+    <div class="buttons">
+        <button id="startBtn">▶ Старт</button>
+        <button id="pauseBtn">⏸ Пауза</button>
+        <button id="cancelBtn">⏹ Скасувати</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
